@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Runtime data
+settings.json
+dashboard.log
+*.log
+
+# Local/downloading front-end asset
+static/echarts.min.js
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local release artifact created by PUBLISH_TO_GITHUB.ps1
+Pi-Power-Thermal-Dashboard-v*.zip
+
+# Publish safety / local Git metadata
+.git/
+.git-ACCIDENTAL-BACKUP-*/

@@ -1,0 +1,21 @@
+[Unit]
+Description=Raspberry Pi Power & Thermal Dashboard
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/pi-power-dashboard
+Environment=PYTHONUNBUFFERED=1
+Environment=FAN_BIND_HOST=0.0.0.0
+Environment=FAN_PORT=5000
+Environment=FAN_SETTINGS_PATH=/var/lib/pi-power-dashboard/settings.json
+Environment=FAN_LOG_PATH=/var/log/pi-power-dashboard/dashboard.log
+ExecStart=/opt/pi-power-dashboard/.venv/bin/python /opt/pi-power-dashboard/fan_dashboard.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=false
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Pi Power and Thermal Dashboard Preview</title>
+<desc id="desc">Synthetic preview of a local Raspberry Pi thermal, fan, power, battery and network dashboard.</desc>
+<rect width="1280" height="720" fill="#0b1220"/>
+<rect x="0" y="0" width="1280" height="58" fill="#121c2d"/>
+<circle cx="27" cy="29" r="10" fill="#f97316"/>
+<text x="52" y="35" font-family="Arial, sans-serif" font-size="22" fill="#e5edf9" font-weight="700">Pi Power &amp; Thermal Dashboard</text>
+<text x="1055" y="35" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">LOCAL HOST • :5000</text>
+
+<g font-family="Arial, sans-serif">
+  <rect x="24" y="82" width="238" height="132" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="46" y="113" font-size="15" fill="#9fb0c8">CPU TEMPERATURE</text>
+  <text x="46" y="166" font-size="44" fill="#f8fafc" font-weight="700">108°F</text>
+  <text x="46" y="193" font-size="14" fill="#34d399">Target 110°F • Fan 41%</text>
+
+  <rect x="280" y="82" width="238" height="132" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="302" y="113" font-size="15" fill="#9fb0c8">UPS / BATTERY</text>
+  <text x="302" y="166" font-size="44" fill="#f8fafc" font-weight="700">86%</text>
+  <text x="302" y="193" font-size="14" fill="#60a5fa">16.72 V • Charging</text>
+
+  <rect x="536" y="82" width="238" height="132" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="558" y="113" font-size="15" fill="#9fb0c8">CPU / MEMORY</text>
+  <text x="558" y="166" font-size="44" fill="#f8fafc" font-weight="700">27%</text>
+  <text x="558" y="193" font-size="14" fill="#a78bfa">Memory 42% • 2.4 GHz</text>
+
+  <rect x="792" y="82" width="238" height="132" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="814" y="113" font-size="15" fill="#9fb0c8">NETWORK</text>
+  <text x="814" y="166" font-size="30" fill="#f8fafc" font-weight="700">12.4 MB/s</text>
+  <text x="814" y="193" font-size="14" fill="#38bdf8">Wi-Fi • -54 dBm</text>
+
+  <rect x="1048" y="82" width="208" height="132" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="1070" y="113" font-size="15" fill="#9fb0c8">SYSTEM</text>
+  <text x="1070" y="156" font-size="23" fill="#34d399" font-weight="700">HEALTHY</text>
+  <text x="1070" y="185" font-size="14" fill="#94a3b8">Uptime 6d 14:22</text>
+
+  <rect x="24" y="238" width="748" height="264" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="46" y="272" font-size="17" fill="#e5edf9" font-weight="700">CPU Temperature &amp; Fan Speed</text>
+  <line x1="74" y1="454" x2="730" y2="454" stroke="#2d3e57"/>
+  <line x1="74" y1="318" x2="74" y2="454" stroke="#2d3e57"/>
+  <polyline points="76,418 130,400 185,412 240,377 300,389 360,360 420,382 490,340 560,350 620,320 690,342 728,304" fill="none" stroke="#f97316" stroke-width="4"/>
+  <polyline points="76,430 130,430 185,418 240,410 300,392 360,376 420,382 490,365 560,350 620,338 690,330 728,320" fill="none" stroke="#22c55e" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="80" y="485" font-size="13" fill="#94a3b8">Live rolling telemetry • target, current temperature, and PWM fan response</text>
+
+  <rect x="794" y="238" width="462" height="264" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="816" y="272" font-size="17" fill="#e5edf9" font-weight="700">Fan &amp; Power Controls</text>
+  <rect x="816" y="300" width="190" height="42" rx="8" fill="#1e293b"/>
+  <text x="835" y="327" font-size="15" fill="#f8fafc">Smart Fan</text>
+  <rect x="1026" y="300" width="190" height="42" rx="8" fill="#1e293b"/>
+  <text x="1044" y="327" font-size="15" fill="#f8fafc">Smart Power</text>
+  <text x="816" y="382" font-size="14" fill="#9fb0c8">Ambient 76.4°F • Battery sensor 88.1°F</text>
+  <text x="816" y="414" font-size="14" fill="#9fb0c8">Governor: conservative • Fan RPM: 3,820</text>
+  <text x="816" y="462" font-size="14" fill="#34d399">No current undervoltage or thermal throttle</text>
+
+  <rect x="24" y="526" width="1232" height="166" rx="12" fill="#121c2d" stroke="#26354b"/>
+  <text x="46" y="560" font-size="17" fill="#e5edf9" font-weight="700">Battery, VBUS, Storage &amp; Network Telemetry</text>
+  <g fill="#1e293b">
+    <rect x="46" y="581" width="228" height="85" rx="8"/>
+    <rect x="292" y="581" width="228" height="85" rx="8"/>
+    <rect x="538" y="581" width="228" height="85" rx="8"/>
+    <rect x="784" y="581" width="228" height="85" rx="8"/>
+    <rect x="1030" y="581" width="204" height="85" rx="8"/>
+  </g>
+  <text x="66" y="612" font-size="13" fill="#94a3b8">BATTERY CURRENT</text><text x="66" y="645" font-size="26" fill="#f8fafc">1.28 A</text>
+  <text x="312" y="612" font-size="13" fill="#94a3b8">VBUS POWER</text><text x="312" y="645" font-size="26" fill="#f8fafc">9.8 W</text>
+  <text x="558" y="612" font-size="13" fill="#94a3b8">DISK USAGE</text><text x="558" y="645" font-size="26" fill="#f8fafc">44%</text>
+  <text x="804" y="612" font-size="13" fill="#94a3b8">TOP PROCESS</text><text x="804" y="645" font-size="20" fill="#f8fafc">python3</text>
+  <text x="1050" y="612" font-size="13" fill="#94a3b8">1-WIRE SENSOR</text><text x="1050" y="645" font-size="18" fill="#f8fafc">28-xxxxxxxx</text>
+</g>
+</svg>

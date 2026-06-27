@@ -1,0 +1,11 @@
+SAFE PUBLISH PACKAGE
+
+1. Extract this ZIP only into:
+   C:\Users\<your username>\Documents\GitHub\
+
+2. The extracted project folder must be exactly:
+   C:\Users\<your username>\Documents\GitHub\Pi-Power-Thermal-Dashboard
+
+3. Run PUBLISH_TO_GITHUB.ps1 from that project folder.
+
+The script has safety checks and will refuse to run from Downloads or any other folder.
